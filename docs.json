@@ -43,14 +43,14 @@
       {
         "tab": "Documentação técnica",
         "pages": [
+          "untitled-page",
           {
             "group": "Getting Started",
             "pages": [
               "authentication",
               "error-handling"
             ]
-          },
-          "untitled-page"
+          }
         ]
       },
       {
