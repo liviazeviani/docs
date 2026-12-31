@@ -43,7 +43,13 @@
       {
         "tab": "Documentação técnica",
         "pages": [
-          "untitled-page",
+          "untitled-page"
+        ]
+      },
+      {
+        "tab": "Task Flow API",
+        "hidden": true,
+        "pages": [
           {
             "group": "Getting Started",
             "pages": [
