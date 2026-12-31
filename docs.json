@@ -50,12 +50,7 @@
               "authentication",
               "error-handling"
             ]
-          }
-        ]
-      },
-      {
-        "tab": "API Reference",
-        "groups": [
+          },
           {
             "group": "Endpoints",
             "openapi": "openapi.yaml"
