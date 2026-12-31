@@ -23,16 +23,34 @@
     ],
     "tabs": [
       {
+        "tab": "Quem sou",
+        "pages": [
+          "index"
+        ]
+      },
+      {
+        "tab": "Design instrucional",
+        "pages": [
+          "untitled-page-2"
+        ]
+      },
+      {
+        "tab": "Design de aprendizagem",
+        "pages": [
+          "quickstart"
+        ]
+      },
+      {
         "tab": "Documentação técnica",
-        "groups": [
+        "pages": [
           {
             "group": "Getting Started",
             "pages": [
-              "quickstart",
               "authentication",
               "error-handling"
             ]
-          }
+          },
+          "untitled-page"
         ]
       },
       {
@@ -43,21 +61,6 @@
             "openapi": "openapi.yaml"
           }
         ]
-      },
-      {
-        "tab": "Design instrucional",
-        "pages": [
-          "untitled-page-2"
-        ]
-      },
-      {
-        "tab": "Quem sou",
-        "pages": [
-          "index"
-        ]
-      },
-      {
-        "tab": "Design de aprendizagem"
       }
     ]
   },
